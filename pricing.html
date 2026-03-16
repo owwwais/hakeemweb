@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسعار | حَكِيمٌ</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Alyamama Font for Logo -->
+    <link href="https://fonts.googleapis.com/css2?family=Alyamama:wght@900&display=swap" rel="stylesheet">
+    <!-- Tajawal Font for Body -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Base CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pricing-cards {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        .pricing-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            width: 320px;
+            text-align: center;
+            border: 1px solid var(--border-light);
+        }
+        .pricing-card.popular {
+            border: 2px solid var(--color-primary);
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+        .price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--color-primary);
+            margin: 20px 0;
+        }
+        .price span {
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+            text-align: right;
+        }
+        .features-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .features-list li svg {
+            color: var(--color-success);
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html" class="logo-text">حَكِيمٌ</a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#features">المميزات</a>
+                <a href="pricing.html" class="active">الأسعار</a>
+                <a href="contact.html">تواصل معنا</a>
+                <a href="terms.html">شروط الاستخدام</a>
+                <a href="privacy.html">سياسة الخصوصية</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="index.html#download" class="btn btn-primary btn-sm">حمل التطبيق</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" aria-label="فتح القائمة">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="section-padding bg-light" style="min-height: 80vh; padding-top: 140px;">
+        <div class="container">
+            <div class="text-center" style="text-align: center; margin-bottom: 50px;">
+                <h1 style="font-size: 2.5rem; margin-bottom: 16px;">خطط أسعار تناسب احتياجك الأكاديمي</h1>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">اختر الباقة المناسبة للارتقاء بمستواك الجامعي والتخلص من القلق الأكاديمي.</p>
+            </div>
+
+            <div class="pricing-cards">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <h3>الباقة المجانية</h3>
+                    <p class="feature-desc">مثالية للتعرف على التطبيق</p>
+                    <div class="price">مجانًا</div>
+                    <ul class="features-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            إدارة خطة دراسية واحدة
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            تتبع المعدل الأساسي
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            جدول مهام يومي مبسط
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-outline" style="width: 100%;">البدء مجاناً</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card popular">
+                    <div class="badge" style="margin-bottom: 10px;">الأكثر طلباً</div>
+                    <h3>باقة التفوق (Pro)</h3>
+                    <p class="feature-desc">للطالب الذي يبحث عن الامتياز</p>
+                    <div class="price">49<span> ريال / ترم</span></div>
+                    <ul class="features-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            كل ميزات الباقة المجانية
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            استخراج الخطة بالذكاء الاصطناعي
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            مخطط ذكي تفاعلي (سحب وإفلات)
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            تنبيهات استباقية للمتطلبات
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" style="width: 100%;">اشترك الآن</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="dev-signature">
+                <div class="footer-logos">
+                    <span class="logo-text text-white">حَكِيمٌ</span>
+                    <img src="logo.svg" alt="شعار المطور" class="signature-logo white-logo">
+                </div>
+                <div class="dev-info">
+                    <a href="https://owwwais.com" target="_blank" class="dev-link">
+                        <i class="fa-solid fa-globe"></i>
+                        owwwais.com
+                    </a>
+                    <a href="mailto:info@owwwais.com" class="dev-link">
+                        <i class="fa-solid fa-envelope"></i>
+                        info@owwwais.com
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 تطبيق حَكِيمٌ. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
